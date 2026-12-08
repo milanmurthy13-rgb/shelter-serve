@@ -1,0 +1,276 @@
+[
+  {
+    "id": "sample",
+    "type": "hygiene",
+    "created": 1794964950.045286,
+    "example": true,
+    "items": [
+      {
+        "name": "Toothbrushes",
+        "unit": "each",
+        "need": 80,
+        "have": 62
+      },
+      {
+        "name": "Toothpaste",
+        "unit": "tubes",
+        "need": 80,
+        "have": 80
+      },
+      {
+        "name": "Deodorant",
+        "unit": "sticks",
+        "need": 80,
+        "have": 51
+      },
+      {
+        "name": "Bar soap",
+        "unit": "bars",
+        "need": 80,
+        "have": 80
+      },
+      {
+        "name": "Shampoo",
+        "unit": "bottles",
+        "need": 80,
+        "have": 44
+      },
+      {
+        "name": "Socks",
+        "unit": "pairs",
+        "need": 160,
+        "have": 90
+      }
+    ],
+    "log": [
+      {
+        "at": 1795051350.0452878,
+        "items": {
+          "Toothbrushes": 10,
+          "Deodorant": 20
+        },
+        "actions": [
+          "shopping",
+          "delivering"
+        ],
+        "hours": 2.5
+      }
+    ]
+  },
+  {
+    "id": "d1a20b25e1e5",
+    "type": "breakfast",
+    "created": 1795483361.765723,
+    "example": false,
+    "items": [
+      {
+        "name": "Eggs",
+        "unit": "dozen",
+        "need": 10,
+        "have": 4
+      },
+      {
+        "name": "Bread",
+        "unit": "loaves",
+        "need": 12,
+        "have": 12
+      },
+      {
+        "name": "Oatmeal",
+        "unit": "lb",
+        "need": 8,
+        "have": 3
+      },
+      {
+        "name": "Bananas",
+        "unit": "bunches",
+        "need": 10,
+        "have": 10
+      },
+      {
+        "name": "Orange juice",
+        "unit": "gallons",
+        "need": 6,
+        "have": 2
+      },
+      {
+        "name": "Paper plates",
+        "unit": "packs of 50",
+        "need": 2,
+        "have": 2
+      }
+    ],
+    "log": []
+  },
+  {
+    "id": "d1a22f0c9ac6",
+    "type": "brunch",
+    "created": 1796085684.934067,
+    "example": false,
+    "items": [
+      {
+        "name": "Pancake mix",
+        "unit": "boxes",
+        "need": 10,
+        "have": 7
+      },
+      {
+        "name": "Syrup",
+        "unit": "bottles",
+        "need": 8,
+        "have": 8
+      },
+      {
+        "name": "Sausage links",
+        "unit": "packs",
+        "need": 12,
+        "have": 8
+      },
+      {
+        "name": "Fruit cups",
+        "unit": "cases",
+        "need": 4,
+        "have": 2
+      },
+      {
+        "name": "Coffee",
+        "unit": "lb",
+        "need": 5,
+        "have": 5
+      },
+      {
+        "name": "Cups",
+        "unit": "sleeves",
+        "need": 4,
+        "have": 4
+      }
+    ],
+    "log": [
+      {
+        "at": 1796085730.239058,
+        "items": {
+          "Pancake mix": 1,
+          "Sausage links": 3,
+          "Fruit cups": 1,
+          "Cups": 2
+        },
+        "actions": [
+          "transportation"
+        ],
+        "hours": 1
+      }
+    ]
+  },
+  {
+    "id": "d1a22f1fb3be",
+    "type": "breakfast",
+    "created": 1796086936.510328,
+    "example": false,
+    "items": [
+      {
+        "name": "Eggs",
+        "unit": "dozen",
+        "need": 10,
+        "have": 6
+      },
+      {
+        "name": "Bread",
+        "unit": "loaves",
+        "need": 12,
+        "have": 12
+      },
+      {
+        "name": "Oatmeal",
+        "unit": "lb",
+        "need": 8,
+        "have": 4
+      },
+      {
+        "name": "Bananas",
+        "unit": "bunches",
+        "need": 10,
+        "have": 10
+      },
+      {
+        "name": "Orange juice",
+        "unit": "gallons",
+        "need": 6,
+        "have": 3
+      },
+      {
+        "name": "Paper plates",
+        "unit": "packs of 50",
+        "need": 2,
+        "have": 2
+      }
+    ],
+    "log": [
+      {
+        "at": 1796086957.612176,
+        "items": {
+          "Eggs": 2,
+          "Oatmeal": 1,
+          "Orange juice": 1
+        },
+        "actions": [
+          "delivering"
+        ],
+        "hours": 1
+      }
+    ]
+  },
+  {
+    "id": "d1a22f24735a",
+    "type": "breakfast",
+    "created": 1796087247.706996,
+    "example": false,
+    "items": [
+      {
+        "name": "Eggs",
+        "unit": "dozen",
+        "need": 10,
+        "have": 4
+      },
+      {
+        "name": "Bread",
+        "unit": "loaves",
+        "need": 12,
+        "have": 12
+      },
+      {
+        "name": "Oatmeal",
+        "unit": "lb",
+        "need": 8,
+        "have": 3
+      },
+      {
+        "name": "Bananas",
+        "unit": "bunches",
+        "need": 10,
+        "have": 10
+      },
+      {
+        "name": "Orange juice",
+        "unit": "gallons",
+        "need": 6,
+        "have": 2
+      },
+      {
+        "name": "Paper plates",
+        "unit": "packs of 50",
+        "need": 2,
+        "have": 2
+      }
+    ],
+    "log": [
+      {
+        "at": 1796087257.643115,
+        "items": {},
+        "actions": [
+          "delivering"
+        ],
+        "hours": 1
+      }
+    ]
+  }
+]
